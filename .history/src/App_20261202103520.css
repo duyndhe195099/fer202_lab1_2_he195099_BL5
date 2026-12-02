@@ -1,0 +1,119 @@
+.app {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.card {
+  width: 420px;
+  border: 1px solid #ccc;
+  padding: 20px;
+  background: #fff;
+}
+
+/* Header */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.avatar-wrap {
+  position: relative;
+}
+
+.avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+}
+
+.status-badge {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  font-size: 10px;
+  padding: 1px 6px;
+  border-radius: 10px;
+  color: #fff;
+}
+
+.status-badge.online {
+  background: green;
+}
+
+.status-badge.offline {
+  background: gray;
+}
+
+.profile-name {
+  margin: 1;
+}
+
+.profile-sub {
+  margin: 4px 0;
+  color: #999;
+  font-size: 13px;
+}
+
+.profile-id {
+  margin: 0;
+  font-size: 13px;
+}
+
+/* Sections */
+.section-title {
+  font-size: 22px;
+  margin: 18px 0 6px;
+}
+
+.profile p {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+.muted {
+  color: #999;
+}
+
+.hobbies {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 15px;
+  font-size: 13px;
+}
+
+.btn-status {
+  margin-top: 10px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+/* Friends */
+.friends-title {
+  font-weight: normal;
+  margin: 20px 0 5px;
+}
+
+.friend-list {
+  list-style: none;
+  padding: 0;
+}
+
+.friend-item {
+  margin: 8px 0;
+}
+
+.btn-follow {
+  margin-left: 5px;
+  cursor: pointer;
+}
+* {
+  font-weight: normal !important;
+}
+
+* {
+  color: #000 !important;
+}
